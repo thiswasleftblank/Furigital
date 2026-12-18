@@ -1,4 +1,5 @@
 # Furigital
+(C) Copyright 2026, thiswasleftblank.
 
 ## What is Furigital?
 Furigital is free & open-source fursuit software!
